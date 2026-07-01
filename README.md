@@ -1,0 +1,2 @@
+# Platform-post-text-and-image-generator
+製作輸入產品名及相關產品資訊及對標受眾等相關資訊後，一鍵自動化生成符合不同平台演算法，同時符合SEO及GEO搜尋原則的IG，FB，Threads三種平台的貼文文案及貼文圖片的互動式PAW網頁
